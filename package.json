@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "playwright-demo",
+=======
+  "name": "demo",
+>>>>>>> d9c462e8d23743e98f428297bf4f738c99b2dc91
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
