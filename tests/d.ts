@@ -5,8 +5,7 @@ test('Verify login functionality', async ({ page }) => {
 
     const loginPage = new LoginPage(page);
 
-    //login
-
+    
     await loginPage.open();
 
     await loginPage.login('your_username', 'your_password');
