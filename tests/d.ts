@@ -12,5 +12,5 @@ test('Verify login functionality', async ({ page }) => {
     await loginPage.login('your_username', 'your_password');
 
     await expect(page).toHaveURL(/dashboard/);
-    await loginPage.createaccount();
+    
 });
