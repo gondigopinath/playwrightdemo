@@ -7,8 +7,19 @@ test('Verify login functionality', async ({ page }) => {
 
     await loginPage.open();
 
-    await loginPage.login('your_username', 'your_password');
+    await loginPage.login('Admin', 'admin123');
 
     await expect(page).toHaveURL(/dashboard/);
-    await loginPage.createaccount();
+    
+});
+test('Verify login functionality for invalid username', async ({ page }) => {
+
+    const loginPage = new LoginPage(page);
+
+    await loginPage.open();
+
+    await loginPage.login('gopi', 'admin123');
+
+   
+    
 });
