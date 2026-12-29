@@ -22,3 +22,14 @@ test('Verify login functionality for invalid username', async ({ page }) => {
 
     
 });
+test('Verify login functionality for invalid password', async ({ page }) => {
+
+    const loginPage = new LoginPage(page);
+
+    await loginPage.open();
+
+    await loginPage.login('gopi', 'password');
+
+   
+    
+});
