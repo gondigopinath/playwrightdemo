@@ -12,3 +12,14 @@ test('Verify login functionality', async ({ page }) => {
     await expect(page).toHaveURL(/dashboard/);
     
 });
+test('Verify login functionality for invalid username', async ({ page }) => {
+
+    const loginPage = new LoginPage(page);
+
+    await loginPage.open();
+
+    await loginPage.login('gopi', 'admin123');
+
+    await expect(loginPage.errormessage).toBeVisible();
+    
+});

@@ -6,7 +6,7 @@ export class LoginPage {
     readonly username: Locator;
     readonly password: Locator;
     readonly loginButton: Locator;
-  
+    readonly errormessage: Locator;
 
     constructor(page: Page) {
 
@@ -15,7 +15,7 @@ export class LoginPage {
         this.username = page.getByPlaceholder("Username");
         this.password = page.getByPlaceholder("Password");
         this.loginButton =page.getByRole('button', { name: /login/i });
-        
+        this.errormessage =page.locator('Invalid credentials');
   
     }
 
