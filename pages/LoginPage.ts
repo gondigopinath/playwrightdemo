@@ -6,22 +6,22 @@ export class LoginPage {
     readonly username: Locator;
     readonly password: Locator;
     readonly loginButton: Locator;
-    readonly createaccountlink:Locator;
+  
 
     constructor(page: Page) {
 
         this.page = page;
 
-        this.username = page.locator('#username');
-        this.password = page.locator('#password');
-        this.loginButton = page.locator('#login');
-        this.createaccountlink =page.locator('#createaccountlink');
+        this.username = page.getByPlaceholder("Username");
+        this.password = page.getByPlaceholder("Password");
+        this.loginButton =page.getByRole('button', { name: /login/i });
+        
   
     }
 
     async open(): Promise<void> {
 
-        await this.page.goto('https://your-application-url.com');
+        await this.page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
         
 
     }
@@ -34,9 +34,7 @@ export class LoginPage {
 
     }
 
-    async createaccount():Promise<void>{
-        await this.createaccountlink.click();
-    }
+    
 
 
 }
