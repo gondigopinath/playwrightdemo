@@ -20,6 +20,5 @@ test('Verify login functionality for invalid username', async ({ page }) => {
 
     await loginPage.login('gopi', 'admin123');
 
-    await expect(loginPage.errormessage);
     
 });
